@@ -1,5 +1,3 @@
-# Element
-
 creating:
 `ticuare.element({})` or `ticuare.newElement({})`
 
