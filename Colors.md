@@ -1,5 +1,3 @@
-# Colors
-
 Array of three colors defined as numbers in range 0-15
 
 * Attribute of:
