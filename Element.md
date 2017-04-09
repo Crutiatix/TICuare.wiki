@@ -14,6 +14,7 @@ Attributes:
 - [**shadow**](Shadow) - _[table]_ = table containing attributes of element's shadow
 - [**text**](Text) - _[table]_ = table containing attributes of element's text
 - [**icon**](Icon) - _[table]_ = table containing attributes of element's icon
+- [**offset**](Offset) - _[table]_ = table containing keys _x_ and _y_ defining offset of element
 - [**drag**](Drag) - _[table]_ = table containing attributes defining draging of element
 - [**content**](Content) - _[table]_ = table containing attributes defining content of element
 - [_mouse events_](Mouse_events) - _[function]_ = functions called on specific mouse event
