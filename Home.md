@@ -16,9 +16,9 @@ Elements can be styled, grouped and anchored together, also can contain a other 
 
 Setup
 
-- Elements
-  - dimensions
-  - border
+- [Elements](Element)
+  - dimensions and offset
+  - [border](Border)
   - text
   - drag
   - content and scrolling
