@@ -1,4 +1,3 @@
-# Border
 Table containing attributes defining appearance of element's border.
 
 - Attribute of:
