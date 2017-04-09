@@ -16,19 +16,21 @@ Elements can be styled, grouped and anchored together, also can contain a other 
 
 Setup
 
-* Elements
- - dimensions
- - border
- - text
- - drag
- - content and scrolling
- - icon
- - callbacks mouse events
-* Styles
-* Groups
-* Anchors
-* Visiblity and activity
-* Indexes and priority order
-* Removing
+- Elements
+  - dimensions
+  - border
+  - text
+  - drag
+  - content and scrolling
+  - icon
+  - callbacks mouse events
+- Styles
+- Groups
+- Anchors
+- Visiblity and activity
+- Indexes and priority order
+- Removing
 
 Examples
+
+Code snippets / extensions
