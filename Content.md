@@ -26,14 +26,14 @@ Lastly, it's possible to redefine content **dimensions** at runtime with _elemen
   - ##### **element:setScroll**
     - arguments:
       - _[table]_
-        - **x** = _[number]_ (0) - Number 0 - 1 defining content scroll. 0 is at left, 1 at right.
-        - **y** = _[number]_ (0) - Number 0 - 1 defining content scroll. 0 is at top, 1 at bottom.
+        - **x** = _[number]_ - Number 0 - 1 defining content scroll. 0 is at left, 1 at right.
+        - **y** = _[number]_ - Number 0 - 1 defining content scroll. 0 is at top, 1 at bottom.
   - ##### **element:getScroll**
     - return:
       - _[table]_
-        - **x** = _[number]_ (0) - Number 0 - 1 defining content scroll. 0 is at left, 1 at right.
-        - **y** = _[number]_ (0) - Number 0 - 1 defining content scroll. 0 is at top, 1 at bottom.
+        - **x** = _[number]_ - Number 0 - 1 defining content scroll. 0 is at left, 1 at right.
+        - **y** = _[number]_ - Number 0 - 1 defining content scroll. 0 is at top, 1 at bottom.
   - ##### **element:setContentDimensions**
     - arguments:
-      - **w** = _[number]_ (element.w) - virtual width of content. Important when scrolling.
-      - **h** = _[number]_ (element.h) - virtual width of content. Important when scrolling.
+      - **w** = _[number]_ - virtual width of content. Important when scrolling.
+      - **h** = _[number]_ - virtual width of content. Important when scrolling.
