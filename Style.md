@@ -4,6 +4,12 @@ Element-specific attributes will not be overwritten by styles.
 - #### Attributes:
   - same as in [element](Element)
 - #### Methods:
+  - ##### **ticuare.newStyle**
+    - define new style
+    - arguments:
+      - _[table]_ = table containing attributes
+    - return:
+      - _[object]_ = self element
   - ##### **element:style**
     - apply specified style on element
     - arguments:
