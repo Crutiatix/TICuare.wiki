@@ -10,7 +10,7 @@
   - [drag](Drag)
   - [content and scrolling](Content)
   - [icon](Icon)
-  - [callbacks mouse events](Callback)
+  - [mouse events](Callback)
 - [Styles](Style)
 - [Groups](Group)
 - [Anchors](Anchor)
