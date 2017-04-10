@@ -28,7 +28,7 @@ Lastly, it's possible to redefine content **dimensions** at runtime with _elemen
       - _[table]_
         - **x** = _[number]_ (0) - Number 0 - 1 defining content scroll. 0 is at left, 1 at right.
         - **y** = _[number]_ (0) - Number 0 - 1 defining content scroll. 0 is at top, 1 at bottom.
-  - ##### **element:setScroll**
+  - ##### **element:getScroll**
     - return:
       - _[table]_
         - **x** = _[number]_ (0) - Number 0 - 1 defining content scroll. 0 is at left, 1 at right.
