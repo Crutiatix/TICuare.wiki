@@ -16,7 +16,7 @@ Scrolling is set in the content atribute using scroll atribute. You can later se
   - **scroll** = _[table]_ ({x=0,y=0})- define initial scroll of content
     - **x** = _[number]_ (0) - Number 0 - 1 defining content scroll. 0 is at left, 1 at right.
     - **y** = _[number]_ (0) - Number 0 - 1 defining content scroll. 0 is at top, 1 at bottom.
-- #### Functions:
+- #### Methods:
   - ##### **element:setContent**
     - arguments: 
       - _[function]_ - **function** containing drawing something
