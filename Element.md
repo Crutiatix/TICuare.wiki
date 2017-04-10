@@ -15,7 +15,7 @@ creating:
   - [**offset**](Offset) = _[table]_ - table containing keys _x_ and _y_ defining offset of element
   - [**drag**](Drag) = _[table]_ - table containing attributes defining draging of element
   - [**content**](Content) = _[table]_ - table containing attributes defining content of element
-  - [_mouse events_](Callbacks) = _[function]_ - functions called on specific mouse event
+  - [_mouse events_](Callback) = _[function]_ - functions called on specific mouse event
 - #### Methods:
   - [**:style()**](Style#elementstyle) = apply specified style on element
   - [**:group()**](Group) = add element to specified group
