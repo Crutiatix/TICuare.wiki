@@ -17,7 +17,7 @@ creating:
   - [**content**](Content) = _[table]_ - table containing attributes defining content of element
   - [_mouse events_](Mouse_events) = _[function]_ - functions called on specific mouse event
 - #### Methods:
-  - [**:style()**](Style) = apply specified style on element
+  - [**:style()**](Style#elementstyle) = apply specified style on element
   - [**:group()**](Group) = add element to specified group
   - [**:anchor()**](Anchor) = anchor element to another element
   - [**:setContent()**](Content#elementsetcontent)
