@@ -3,7 +3,7 @@ Table containing attributes defining appearance of element's text.
 - Attribute of:
   - [element](Element)
 - Attributes:
-  - **display** = _[string]_
+  - **display** = _[string]_ - can be multiline
   - **font** = _[bool]_ (false) - if _true_ use font() else print()
   - **space** = _[number]_ (5) - width of a space character. Has a effect if _font_ is _true_.
   - **spacing** = _[number]_ (font and 8 or 6) - line height. It affects space between lines.
