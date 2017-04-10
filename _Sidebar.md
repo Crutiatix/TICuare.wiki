@@ -14,9 +14,9 @@
 - [Styles](Style)
 - [Groups](Group)
 - [Anchors](Anchor)
-- [Visiblity and activity]
-- [Indexes and priority order]
-- [Removing elements]
+- [Visiblity and Activity](Visibility-and-Activity)
+- [Priority order](Priority-order)
+- [Removing](Removing)
 
 [Examples](Examples)
 
