@@ -14,7 +14,7 @@ Elements can be styled, grouped and anchored together, also can contain a other 
 
 # Manual
 
-Setup
+[Setup](Setup)
 
 - [Elements](Element)
   - [offset](Offset)
@@ -26,13 +26,13 @@ Setup
   - [content and scrolling](Content)
   - [icon](Icon)
   - [callbacks mouse events](Callback)
-- Styles
-- Groups
-- Anchors
-- Visiblity and activity
-- Indexes and priority order
-- Removing
+- [Styles](Style)
+- [Groups](Group)
+- [Anchors](Anchor)
+- [Visiblity and activity]
+- [Indexes and priority order]
+- [Removing elements]
 
-Examples
+[Examples](Examples)
 
 Code snippets / extensions
