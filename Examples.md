@@ -137,8 +137,7 @@ ticuare.element({
       y = true      --movement is restricted on the vertical axis
     },
     bounds = {      --we just set horizontal bounds
-      {x = 20},     -- from position (global)
-      {x = 60}      -- to position (global)
+      x={20,60},    -- horizontal position min and max(global)
     }
   }
 })
@@ -153,8 +152,8 @@ ticuare.element({
   drag = {
     enabled = true,
     bounds = {
-      {x = 20, y = 20},
-      {x = 220, y = 116}
+      x={20, 220},
+      y={20, 116},
     }
   }
 })
@@ -200,8 +199,9 @@ myElement = ticuare.element({
     enabled = true,
   },
     content ={
-      w = 50,         -- set size of content
-      h = 50          -- if set with wrap attribute, so conten is drawed only in this box
+      w = 100,        -- set virtual size of content. Important for scrolling
+      h = 100,
+      wrap = true     --content is clipped inside element borders.
     }
 })
 
@@ -209,6 +209,8 @@ myElement:setContent(function(ref, x, y) -- ref - reference to myElement; x,y to
   print("Content", x+1, y+8)
   print("    of", x+1, y+16)
   print("Element", x+1, y+24)
+  --Aleternately:
+  -- ticuare.mlPrint("Content\n    of\nElement",x+1,y+8)
 end)
 ```
 ![Example 6](https://github.com/Crutiatix/TICuare/blob/master/images/example6.gif?raw=true)
