@@ -1,5 +1,5 @@
 Elements can be removed individualy:
 - ##### **element:remove**
 
-or removed all defined in ticuare:
+or remove all defined elements in ticuare:
 - ##### **ticuare.clear**
