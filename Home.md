@@ -17,13 +17,15 @@ Elements can be styled, grouped and anchored together, also can contain a other 
 Setup
 
 - [Elements](Element)
-  - dimensions and offset
+  - [offset](Offset)
   - [border](Border)
-  - text
-  - drag
-  - content and scrolling
-  - icon
-  - callbacks mouse events
+  - [text](Text)
+  - [colors](Colors)
+  - [shadow](Shadow)
+  - [drag](Drag)
+  - [content and scrolling](Drag)
+  - [icon](Icon)
+  - [callbacks mouse events](Callback)
 - Styles
 - Groups
 - Anchors
