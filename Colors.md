@@ -10,6 +10,6 @@ Array of three colors defined as numbers in range 0-15
   - type: _[table]_ containing _[number]s_
 
 * Definition:
-  - [1] - default color
-  - [2] - hover color
-  - [3] - hold color
+  - [1] - _[number]_ = default color
+  - [2] - _[number]_ =  hover color
+  - [3] - _[number]_ =  hold color
