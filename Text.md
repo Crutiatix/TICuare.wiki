@@ -9,6 +9,7 @@ Table containing attributes defining appearance of element's text.
   - **spacing** = _[number]_ (font and 8 or 6) - line height. It affects space between lines.
   - **key** = _[number]_ (-1) - colorkey. A color which will be transparent/removed. Has a effect if _font_ is _true_.
   - **fixed** = _[bool]_ (false) - Define if a characters should have fixed width. Has a effect if _font_ is _false_.
+  - **center** = _[bool]_ (false) - Define if text should be centered in vertical and horizontal axis
   - [**colors**](Colors) = _[table]_
   - [**shadow**](Shadow) = _[table]_
   - [**offset**](Offset) = _[table]_ 
