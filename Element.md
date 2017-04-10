@@ -2,20 +2,20 @@ creating:
 `ticuare.element({})` or `ticuare.newElement({})`
 
 Attributes:
-- **x** - _[number]_ = x position
-- **y** - _[number]_ = y position
-- **w** - _[number]_ = width
-- **h** - _[number]_ = height
-- **center** - _[bool]_ = if _true_ set default point of positioning into center of element
-- [**colors**](Colors) - _[table]_ = array of 3 colors defined as numbers in range 0-15
-- [**border**](Border) - _[table]_ = table containing attributes of element's border
-- [**shadow**](Shadow) - _[table]_ = table containing attributes of element's shadow
-- [**text**](Text) - _[table]_ = table containing attributes of element's text
-- [**icon**](Icon) - _[table]_ = table containing attributes of element's icon
-- [**offset**](Offset) - _[table]_ = table containing keys _x_ and _y_ defining offset of element
-- [**drag**](Drag) - _[table]_ = table containing attributes defining draging of element
-- [**content**](Content) - _[table]_ = table containing attributes defining content of element
-- [_mouse events_](Mouse_events) - _[function]_ = functions called on specific mouse event
+- **x** = _[number]_ - x position
+- **y** = _[number]_ - y position
+- **w** = _[number]_ - width
+- **h** = _[number]_ - height
+- **center** = _[bool]_ - if _true_ set default point of positioning into center of element
+- [**colors**](Colors) = _[table]_ - array of 3 colors defined as numbers in range 0-15
+- [**border**](Border) = _[table]_ - table containing attributes of element's border
+- [**shadow**](Shadow) = _[table]_ - table containing attributes of element's shadow
+- [**text**](Text) = _[table]_ - table containing attributes of element's text
+- [**icon**](Icon) = _[table]_ - table containing attributes of element's icon
+- [**offset**](Offset) = _[table]_ - table containing keys _x_ and _y_ defining offset of element
+- [**drag**](Drag) = _[table]_ - table containing attributes defining draging of element
+- [**content**](Content) = _[table]_ - table containing attributes defining content of element
+- [_mouse events_](Mouse_events) = _[function]_ - functions called on specific mouse event
 
 Applicable on element:
 - [**:style()**](Style) = apply specified style on element
