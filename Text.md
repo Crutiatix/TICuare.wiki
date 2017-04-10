@@ -1,0 +1,14 @@
+Table containing attributes defining appearance of element's text.
+
+- Attribute of:
+  - [element](Element)
+- Attributes:
+  - **display** = _[string]_
+  - **font** = _[bool]_ (false) - if _true_ use font() else print()
+  - **space** = _[number]_ (5) - width of a space character. Has a effect if _font_ is _true_.
+  - **spacing** = _[number]_ (font and 8 or 6) - line height. It affects space between lines.
+  - **key** = _[number]_ (-1) - colorkey. A color which will be transparent/removed. Has a effect if _font_ is _true_.
+  - **fixed** = _[bool]_ (false) - Define if a characters should have fixed width. Has a effect if _font_ is _false_.
+  - [**colors**](Colors) = _[table]_
+  - [**shadow**](Shadow) = _[table]_
+  - [**offset**](Offset) = _[table]_ 
