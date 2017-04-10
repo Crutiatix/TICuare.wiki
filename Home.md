@@ -23,7 +23,7 @@ Setup
   - [colors](Colors)
   - [shadow](Shadow)
   - [drag](Drag)
-  - [content and scrolling](Drag)
+  - [content and scrolling](Content)
   - [icon](Icon)
   - [callbacks mouse events](Callback)
 - Styles
