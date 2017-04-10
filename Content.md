@@ -16,24 +16,24 @@ Lastly, it's possible to redefine content **dimensions** at runtime with _elemen
     - **x** = _[number]_ (0) - Number 0 - 1 defining content scroll. 0 is at left, 1 at right.
     - **y** = _[number]_ (0) - Number 0 - 1 defining content scroll. 0 is at top, 1 at bottom.
 - Functions:
-  - **element:setContent** - _[function]_ > nil
+  - ##### **element:setContent**
     - arguments: 
       - _[function]_ - **function** containing drawing something
         - arguments: 
           - _[object]_ - a **reference** to element
           - _[number]_ = **x** position of element's content (+border)
           - _[number]_ = **y** position of element's content (+border)
-  - **element:setScroll** - _[table]_ > nil
+  - ##### **element:setScroll**
     - arguments:
       - _[table]_
         - **x** = _[number]_ (0) - Number 0 - 1 defining content scroll. 0 is at left, 1 at right.
         - **y** = _[number]_ (0) - Number 0 - 1 defining content scroll. 0 is at top, 1 at bottom.
-  - **element:setScroll** - nil > _[table]_
+  - ##### **element:setScroll**
     - return:
       - _[table]_
         - **x** = _[number]_ (0) - Number 0 - 1 defining content scroll. 0 is at left, 1 at right.
         - **y** = _[number]_ (0) - Number 0 - 1 defining content scroll. 0 is at top, 1 at bottom.
-  - **element:setContentDimensions** - _[number]_, _[number]_ > nil
+  - ##### **element:setContentDimensions**
     - arguments:
       - **w** = _[number]_ (element.w) - virtual width of content. Important when scrolling.
       - **h** = _[number]_ (element.h) - virtual width of content. Important when scrolling.
