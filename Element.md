@@ -6,7 +6,7 @@ creating:
   - **y** = _[number]_ - y position
   - **w** = _[number]_ - width
   - **h** = _[number]_ - height
-  - **center** = _[bool]_ - if _true_ set default point of positioning into center of element
+  - [**align**](Align) = _[table]_ - table containing keys _x_ and _y_ defining align. Options: 0,1,2.
   - [**colors**](Colors) = _[table]_ - array of 3 colors defined as numbers in range 0-15
   - [**border**](Border) = _[table]_ - table containing attributes of element's border
   - [**shadow**](Shadow) = _[table]_ - table containing attributes of element's shadow
@@ -30,7 +30,7 @@ creating:
   - [**:disable()**](Activity#elementdisable)
   - [**:setVisible()**](Visibility#elementsetvisible)
   - [**:getVisible()**](Visibility#elementgetvisible)
-  - [**:show()**](Visibility#elementshow)
+  - [**:view()**](Visibility#elementview)
   - [**:hide()**](Visibility#elementhide)
   - **:drawSelf()** = draw only this element
   - [**:setHorizontalRange()**](Drag#elementsethorizontalrange) = set normalized number (0-1) of position of element between horizontal bounds
