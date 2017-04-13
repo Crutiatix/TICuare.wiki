@@ -42,3 +42,11 @@ creating:
   - [**:getIndex()**](Indexes#elementgetindex)
   - [**:toFront()**](Indexes#elementtofront)
   - **:remove()** = delete element from ticuare
+
+
+
+Modifications:
+  - v0.6.0
+    - removed *center*
+    - added *align*
+    - renamed *show* to *view*
