@@ -6,7 +6,13 @@ It's designed for [TIC-80 - tiny computer by Nesbox](https://nesbox.itch.io/tic)
 
 **Language:** _lua_
 
-**Size:** roughly _17KB_ full code; _11KB_ minified version
+**Size:** (roughly) 
+  - full version  = _17KB_ 
+  - min version   = _11KB_
+  - micro version = _9KB_
+
+**! Micro version is NOT compatible with others!** It has its own names of symbols. (attributes,functions)
+[More here](Micro)
 
 # Features
 Any UI component is defined by *element*. Elements can represent any UI component: icons, buttons, windows, scrollbars, etc. How elements looks and behaves, is defined by its _attributes_ which are keys in tables.
