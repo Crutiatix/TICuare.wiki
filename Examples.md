@@ -5,7 +5,7 @@ myElement = ticuare.element({
   y = 10,                   -- position y
   w = 20,                   -- width
   h = 20,                   -- height  
-  center = true,            -- this makes as default positioning point center of element instead of left-top corner
+  align = {x=1,y=1},          -- this makes default positioning point center of element instead of left-top corner
   colors = {1,2,3},         -- define a colors for default, hover and hold state (in this order)
   border = {                -- define border style
     colors = {4,5,6},       -- same as before
@@ -46,7 +46,7 @@ myElement1 = ticuare.element({
   text = {
     display = "TICuare - Uare for TIC-80",  -- Text to display
     colors  = {15,14,9},                    -- colors of text for default, hover and held state
-    center = true,                          -- vertical and horizontal centerize 
+    align={x=1,y=1},                          -- vertical and horizontal centerize 
     offset={x=0,y=0}
     fixed = false                           -- if true all characters have fixed size 
 	}
@@ -61,11 +61,11 @@ myElement2 = ticuare.element({
   },
   text = {
     font = true,                  -- write text by user defined font
-    display = "TICuare - Uare for TIC-80",
+    print = "TICuare - Uare for TIC-80",
     colors  = {15,14,9},          -- for now it has no effect
-    center = true,
-    transparent = 5,             -- make specific color transparent
-    space = 5                    -- size of space
+    align={x=1,y=1},
+    key = 5,             -- make specific color transparent
+    gap = 5                    -- size of space
   }
 })
 ```
@@ -82,10 +82,10 @@ myElement = ticuare.element({
       y = 0
   },
     key = 0,            -- default -1 so opaque
-    scale = 1,          -- default 1
+    measure = 1,        -- default 1 (scale)
     flip = 0,           -- default 0
     rotate = 0,         -- default 0
-    size = 1            -- default 1
+    extent = 1          -- default 1
   }
 })
 ```
@@ -106,7 +106,7 @@ myElement1 = ticuare.element({
     if myElement1:getVisible() then     -- If Element in group is visible
       myGroup:hide()                    -- Hide everything in group
     else
-     myGroup:show()                     -- Show everything in group
+     myGroup:view()                     -- Show everything in group
     end
   end
 }):group(myGroup)                       -- add element to group
@@ -132,7 +132,7 @@ ticuare.element({
     width = 2
   },
   drag = {
-    enabled = true,
+    active = true,
     fixed = {
       y = true      --movement is restricted on the vertical axis
     },
@@ -150,7 +150,7 @@ ticuare.element({
     width = 2
   },
   drag = {
-    enabled = true,
+    active = true,
     bounds = {
       x={20, 220},
       y={20, 116},
@@ -170,7 +170,7 @@ myElement1 = ticuare.element({
     width = 2
   },
   drag = {          -- no fixed and bounds definition make it free dragable
-    enabled = true,
+    active = true,
   }
 })
 
@@ -196,7 +196,7 @@ myElement = ticuare.element({
       width = 2
     },
   drag = {
-    enabled = true,
+    active = true,
   },
     content ={
       w = 100,        -- set virtual size of content. Important for scrolling
