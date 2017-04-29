@@ -20,32 +20,31 @@ creating:
   - [**:style()**](Style#elementstyle) = apply specified style on element
   - [**:group()**](Group) = add element to specified group
   - [**:anchor()**](Anchor) = anchor element to another element
-  - [**:setContent()**](Content#elementsetcontent)
-  - [**:setContentDimensions()**](Content#elementsetcontentdimensions)
-  - [**:setScroll()**](Content#elementsetscroll)
-  - [**:getScroll()**](Content#elementgetscroll)
-  - [**:setActive()**](Activity#elementsetactive)
-  - [**:getActive()**](Activity#elementsetscroll)
-  - [**:enable()**](Activity#elementenable)
-  - [**:disable()**](Activity#elementdisable)
-  - [**:setVisible()**](Visibility#elementsetvisible)
-  - [**:getVisible()**](Visibility#elementgetvisible)
-  - [**:view()**](Visibility#elementview)
-  - [**:hide()**](Visibility#elementhide)
+  - [**:Content()**](Content#elementcontent)
+  - [**:scroll()**](Content#elementscroll)
+  - [**:active()**](Activity#elementactive)
+  - [**:visible()**](Visibility#elementvisible)
   - **:drawSelf()** = draw only this element
-  - [**:setHorizontalRange()**](Drag#elementsethorizontalrange) = set normalized number (0-1) of position of element between horizontal bounds
-  - [**:getHorizontalRange()**](Drag#elementgethorizontalrange) = return normalized number (0-1) of position of element between horizontal bounds
-  - [**:setVerticalRange()**](Drag#elementsetverticalrange) = set normalized number (0-1) of position of element between horizontal bounds
-  - [**:getVerticalRange()**](Drag#elementgetverticalrange) = return normalized number (0-1) of position of element between horizontal bounds
-  - [**:setDragBounds()**](Drag#elementsetdragbounds) = set boundaries of dragging. Same as attribute _drag_
-  - [**:setIndex()**](Indexes#elementsetindex)
-  - [**:getIndex()**](Indexes#elementgetindex)
+  - [**:horizontalRange()**](Drag#elementhorizontalrange) = set or get normalized number (0-1) of position of element between horizontal bounds
+  - [**:verticalRange()**](Drag#elementsetverticalrange) = set or get normalized number (0-1) of position of element between horizontal bounds
+  - [**:dragBounds()**](Drag#elementdragbounds) = set boundaries of dragging. Same as attribute _drag_
+  - [**:index()**](Indexes#elementindex)
   - [**:toFront()**](Indexes#elementtofront)
   - **:remove()** = delete element from ticuare
 
 
 
 Modifications:
+  - v0.7.0
+    - renamed *setContent* to *Content*
+    - removed * setContentDimensions*
+    - merged *setScroll* and *getScroll* to *scroll*
+    - merged *setActive* and *getActive* to *active*
+    - merged *setVisible* and *getVisible* to *visible*
+    - merged *setHorizontalRange* and *getHorizontalRange* to *horizontalRange*
+    - merged *setVerticalRange* and *getVerticalRange* to *verticalRange*
+    - renamed *setDragBounds* to *dragBounds*
+    - merged *setIndex* and *getIndex* to *index*
   - v0.6.0
     - removed *center*
     - added *align*
