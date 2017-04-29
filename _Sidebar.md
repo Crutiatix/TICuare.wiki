@@ -19,6 +19,3 @@
 - [Removing](Removing)
 
 [Examples](Examples)
-
-[Micro version](Micro)
-Code snippets / extensions
