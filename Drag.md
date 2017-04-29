@@ -20,27 +20,29 @@ From there, you have many different possibilities for you to set up your own dra
       - [2] = _[number]_ (element.y) - maximal / to vertical position
     - **relative** = _[bool]_ (false) - if _true_ so bound's dimensions are translated acording to actual [anchored](Anchor) element position
 - #### Functions:
-  - ##### **element:setHorizontalRange**
-    - set position of element between horizontal bounds defined as normalized number (0-1)
+  - ##### **element:horizontalRange**
+    - if arguments - set position of element between horizontal bounds defined as normalized number (0-1)
+    - no arguments - return normalized number (0-1) of position of element between horizontal bounds
     - arguments:
       - _[number]_ = in range 0 - 1
-  - ##### **element:getHorizontalRange**
-    - return normalized number (0-1) of position of element between horizontal bounds
     - return:
       - _[number]_ = in range 0 - 1
-  - ##### **element:setVerticalRange**
-    - set position of element between vertical bounds defined as normalized number (0-1)
+  - ##### **element:verticalRange**
+     - if arguments - set position of element between vertical bounds defined as normalized number (0-1)
+    - no arguments - return normalized number (0-1) of position of element between vertical bounds
     - arguments:
       - _[number]_ = in range 0 - 1
-  - ##### **element:getVerticalRange**
-    - return normalized number (0-1) of position of element between vertical bounds
     - return:
       - _[number]_ = in range 0 - 1
-  - ##### **element:setDragBounds**
+  - ##### **element:dragBounds**
     - set boundaries of dragging. Same as attribute _drag_
     - arguments:
       - _[table]_ = {x={min,max},y={min,max}}
 
 #### Modifications:
+  - v0.7.0
+    - merged *setHorizontalRange* and *getHorizontalRange* to *horizontalRange*
+    - merged *setVerticalRange* and *getVerticalRange* to *verticalRange*
+    - renamed *setDragBounds* to *dragBounds*
   - v0.6.0
     - renamed enabled to active
