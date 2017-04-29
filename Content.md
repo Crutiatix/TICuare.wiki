@@ -32,3 +32,9 @@ Scrolling is set in the content atribute using scroll atribute. You can later se
       - _[table]_
         - **x** = _[number]_ - Number 0 - 1 defining content scroll. 0 is at left, 1 at right.
         - **y** = _[number]_ - Number 0 - 1 defining content scroll. 0 is at top, 1 at bottom.
+
+Modifications:
+  - v0.7.0
+    - renamed *setContent* to *Content*
+    - removed * setContentDimensions*
+    - merged *setScroll* and *getScroll* to *scroll*
