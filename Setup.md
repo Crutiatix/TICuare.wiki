@@ -29,6 +29,10 @@ element1 = ticuare.element({...})
 element2 = ticuare.element({...})
 element3 = ticuare.element({...})
 
+element1.onHover = function() 
+  -- Actions when element is focused
+end
+
 ELEMENTS_LIST={element1, element2, element3}
 
 ACTUAL_INDEX=1
@@ -41,8 +45,8 @@ function TIC()
   if btnp(3,1,10) then ACTUAL_INDEX = ACTUAL_INDEX < #ELEMENT_LIST and ACTUAL_INDEX + 1 or 1 end 
  
   cls(0)
-  local actual_element = ELEMENT_LIST[ACTUAL_INDEX]
-  ticuare.update(actual_element, btnp(5,1,10)) -- focused element, define click button
+  local focused_element = ELEMENT_LIST[ACTUAL_INDEX]
+  ticuare.update(focused_element, btnp(5,1,10)) -- focused element, define click button
   ticuare.draw()
 end
 ```
