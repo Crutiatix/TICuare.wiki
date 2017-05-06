@@ -12,6 +12,7 @@ creating:
   - [**shadow**](Shadow) = _[table]_ - table containing attributes of element's shadow
   - [**text**](Text) = _[table]_ - table containing attributes of element's text
   - [**icon**](Icon) = _[table]_ - table containing attributes of element's icon
+  - [**tiled**](Tiled) = _[table]_ - table containing attributes of element's background made from a sprites/tiles
   - [**offset**](Offset) = _[table]_ - table containing keys _x_ and _y_ defining offset of element
   - [**drag**](Drag) = _[table]_ - table containing attributes defining draging of element
   - [**content**](Content) = _[table]_ - table containing attributes defining content of element
@@ -35,6 +36,8 @@ creating:
 
 
 Modifications:
+  - v0.8.0
+    - added *tiled*
   - v0.7.0
     - renamed *setContent* to *Content*
     - removed * setContentDimensions*
