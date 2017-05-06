@@ -6,8 +6,7 @@ Table containing attributes defining appearance of element's text.
   - **print** = _[string]_ - can be multiline
   - **font** = _[bool]_ (false) - if _true_ use font() instead print()
   - **key** = _[table]_ ({colors,-1}) - which colors to change, colorkey - a color which will be transparent/removed. Has a effect if _font_ is _true_.
-  - **w** = _[number]_ - horizontal size of space
-  - **h** = _[number]_ - vertical size of a line/spave
+  - **space** = _[table]_ (w=8,h=8) - horizontal size of space and vertical of line
   - **fixed** = _[bool]_ (false) - Define if a characters should have fixed width. Has a effect if _font_ is _false_.
   - **scale** = _[number]_ (1) - Scale of text
   - [**align**](Align) = _[table]_ - Table containg keys x and y defining horizontal and vertical align
@@ -18,7 +17,7 @@ Table containing attributes defining appearance of element's text.
 #### Modifications:
   - v0.8.0
     - added **scale**
-    - replaced **gap** and **height** for **w** and **h**
+    - replaced **gap** and **height** for **space.w** and **space.h**
   - v0.7.0
     - key became table
     - colors can contain tables of colors if font is used
