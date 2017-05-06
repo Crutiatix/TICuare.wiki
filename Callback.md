@@ -1,4 +1,4 @@
-Callbacks can be set just like normal attributes or directly to element.
+Callbacks can be set just like normal attributes or directly to element. First argument of function refers to the reference of self element.
 
 - #### Methods:
   - **onClick**         = button is clicked down
@@ -10,5 +10,7 @@ Callbacks can be set just like normal attributes or directly to element.
   - **onReleaseHover**  = mouse is not hovering anymore
 
 #### Modifications:
+  - v0.8.0
+    - added reference to element by first argument of function
   - v0.6.0
     - renamed onHold to onPress
