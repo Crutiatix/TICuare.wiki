@@ -8,7 +8,7 @@ It's designed for [TIC-80 - tiny computer by Nesbox](https://nesbox.itch.io/tic)
 
 **Size:** (roughly) 
   - full version  = _22KB_ 
-  - min version   = _15KB_
+  - min version   = _12KB_
 
 # Features
 Any UI component is defined by *element*. Elements can represent any UI component: icons, buttons, windows, scrollbars, etc. How elements looks and behaves, is defined by its _attributes_ which are keys in tables.
@@ -25,10 +25,11 @@ Elements can be styled, grouped and anchored together, also can contain a other 
   - [text](Text)
   - [colors](Colors)
   - [shadow](Shadow)
+  - [tiled](Tiled)
   - [drag](Drag)
   - [content and scrolling](Content)
   - [icon](Icon)
-  - [callbacks mouse events](Callback)
+  - [events](Callback)
 - [Styles](Style)
 - [Groups](Group)
 - [Anchors](Anchor)
@@ -37,5 +38,3 @@ Elements can be styled, grouped and anchored together, also can contain a other 
 - [Removing](Removing)
 
 [Examples](Examples)
-
-Code snippets / extensions
